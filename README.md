@@ -59,7 +59,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** na UCSal, em Salvado
 
 ### 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/jo%C3%A3o-gabriel-bandeira/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/joao-gabriel-bandeira/)
 
 ---
 
